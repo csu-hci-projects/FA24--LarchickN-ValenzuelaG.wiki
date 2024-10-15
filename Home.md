@@ -7,3 +7,4 @@ towards completion. As well as information about practices we followed during th
 repo and completion of our game.
 
 ## Check out the pages below
+### [ASN 1 Information](https://github.com/csu-hci-projects/FA24--LarchickN-ValenzuelaG/wiki/HW-Assignment-1-Information)
